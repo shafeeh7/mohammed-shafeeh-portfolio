@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#15232E">
+<title>Mohammed Shafeeh | Business Development Manager</title>
+<meta name="description" content="Mohammed Shafeeh, Business Development Manager in Jeddah, Saudi Arabia. Aluminium and façade systems, steel, construction solutions and IT technology.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"PlainAmp";src:local("Inter"),local("Arial"),local("Helvetica Neue"),local("Helvetica"),local("Roboto"),local("Segoe UI"),local("Liberation Sans"),local("DejaVu Sans");unicode-range:U+0026}
+:root{
+  --ivory:#F3F4F2; --ivory-2:#E6EAEC; --paper:#FFFFFF;
+  --green:#15232E; --green-2:#24506B; --green-3:#2F7EA1; --green-ink:#0D161D;
+  --gold:#C27A43; --gold-2:#E6A872; --gold-soft:#F5E2D1;
+  --ink:#1A2228; --muted:#5B6770; --line:rgba(21,35,46,.12);
+  --radius:18px; --shadow:0 18px 40px -22px rgba(13,22,29,.38);
+  --serif:"PlainAmp","Playfair Display",Georgia,serif; --sans:"Inter",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+::selection{background:#C27A43;color:#fff}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--sans);background:var(--ivory);color:var(--ink);line-height:1.65;font-size:16px;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--serif);color:var(--green);line-height:1.15;font-weight:600}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.eyebrow::before{content:"";width:28px;height:1.5px;background:var(--gold)}
+.section{padding:110px 0;position:relative}
+.section-head{max-width:640px;margin-bottom:54px}
+.section-head h2{font-size:clamp(32px,4.2vw,46px);margin-top:14px}
+.section-head p{color:var(--muted);margin-top:14px;font-size:17px}
+.edit{display:inline-block;font-family:var(--sans);font-size:12px;font-weight:600;color:#9A6B00;background:#FFF1C9;border:1px dashed #D9A93A;border-radius:6px;padding:1px 7px;letter-spacing:.02em;vertical-align:middle}
+
+/* progress + nav */
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold-2));z-index:200}
+.nav{position:sticky;top:0;z-index:100;background:rgba(243,244,242,.82);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+.nav.scrolled{border-color:var(--line);box-shadow:0 10px 30px -24px rgba(13,22,29,.5)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-weight:600;color:var(--green);font-size:19px}
+.mono{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:var(--gold-2);font-family:var(--serif);font-size:16px;letter-spacing:.04em;box-shadow:inset 0 0 0 2px var(--gold)}
+.menu{display:flex;gap:6px;list-style:none;align-items:center}
+.menu a{position:relative;padding:8px 12px;font-size:14.5px;color:var(--ink);font-weight:500;border-radius:8px;transition:color .25s}
+.menu a::after{content:"";position:absolute;left:12px;right:12px;bottom:3px;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .35s ease}
+.menu a:hover,.menu a.active{color:var(--green)}
+.menu a:hover::after,.menu a.active::after{transform:scaleX(1)}
+.menu .cta{background:var(--green);color:var(--ivory);padding:10px 18px;border-radius:999px;margin-left:8px}
+.menu .cta::after{display:none}
+.menu .cta:hover{color:var(--gold-2);background:var(--green-2)}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;background:transparent;cursor:pointer;position:relative}
+.burger span{position:absolute;left:12px;right:12px;height:2px;background:var(--green);transition:transform .3s,opacity .3s}
+.burger span:nth-child(1){top:15px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:27px}
+.burger.open span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .25s,box-shadow .25s,background .25s,color .25s;cursor:pointer;border:0}
+.btn-gold{background:linear-gradient(135deg,var(--gold),#A3602F);color:var(--green-ink);box-shadow:0 14px 30px -14px rgba(194,122,67,.9)}
+.btn-gold:hover{transform:translateY(-3px);box-shadow:0 20px 36px -14px rgba(194,122,67,1)}
+.btn-ghost{border:1.5px solid var(--green);color:var(--green)}
+.btn-ghost:hover{background:var(--green);color:var(--ivory);transform:translateY(-3px)}
+.btn svg{width:18px;height:18px;transition:transform .25s}
+.btn:hover svg{transform:translateX(4px)}
+
+/* hero */
+.hero{position:relative;padding:70px 0 120px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;z-index:0;pointer-events:none}
+.hero-bg .panel{position:absolute;top:0;right:0;bottom:0;width:44%;background:var(--green);clip-path:polygon(16% 0,100% 0,100% 100%,0 100%)}
+.hero-bg svg.grid{position:absolute;top:0;right:0;width:44%;height:100%;opacity:.55}
+.grid .ln{stroke:var(--gold);stroke-width:1;fill:none;stroke-dasharray:6 10;animation:dash 18s linear infinite}
+.grid .pane{fill:rgba(150,205,232,.07);stroke:rgba(190,200,208,.35);stroke-width:1.2}
+.grid .shine{fill:rgba(150,205,232,.28);animation:shine 6s ease-in-out infinite}
+@keyframes dash{to{stroke-dashoffset:-320}}
+@keyframes shine{0%,100%{opacity:0}50%{opacity:1}}
+.orb{position:absolute;border-radius:50%;filter:blur(2px)}
+.orb.o1{width:340px;height:340px;left:-120px;top:-80px;background:radial-gradient(circle at 30% 30%,rgba(194,122,67,.22),transparent 65%);animation:float 14s ease-in-out infinite}
+.orb.o2{width:220px;height:220px;left:30%;bottom:-90px;background:radial-gradient(circle,rgba(36,80,107,.16),transparent 65%);animation:float 18s ease-in-out infinite reverse}
+@keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(30px,24px)}}
+.hero-in{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;min-height:560px}
+.hero h1{font-size:clamp(42px,6.2vw,76px);font-weight:700;letter-spacing:-.01em;margin:18px 0 10px}
+.hero h1 .gold{color:var(--gold);font-style:italic;font-weight:500}
+.hero .role{font-family:var(--serif);font-size:clamp(20px,2.4vw,26px);color:var(--green-2);font-style:italic;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.typed{border-right:2px solid var(--gold);padding-right:4px;white-space:nowrap;animation:caret 1s step-end infinite}
+@keyframes caret{50%{border-color:transparent}}
+.hero p.lead{font-size:18px;color:var(--muted);max-width:560px;margin:22px 0 30px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
+.badge{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:500;color:var(--green);background:var(--paper);border:1px solid var(--line);padding:7px 14px;border-radius:999px}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(194,122,67,.18)}
+.actions{display:flex;flex-wrap:wrap;gap:14px}
+.photo-wrap{position:relative;justify-self:center;width:min(380px,80vw);aspect-ratio:4/5}
+.photo-ring{position:absolute;inset:-18px;border:1.5px solid var(--gold);border-radius:220px 220px 28px 28px;animation:breathe 6s ease-in-out infinite}
+@keyframes breathe{0%,100%{transform:scale(1);opacity:.9}50%{transform:scale(1.025);opacity:.55}}
+.photo{position:relative;width:100%;height:100%;border-radius:200px 200px 22px 22px;background:linear-gradient(160deg,var(--paper),var(--ivory-2));border:6px solid var(--paper);box-shadow:0 40px 70px -30px rgba(0,0,0,.55);display:grid;place-items:center;text-align:center;overflow:hidden}
+.photo .ph{display:flex;flex-direction:column;align-items:center;gap:12px;color:var(--muted);font-size:14px;padding:20px}
+.photo .ph svg{width:84px;height:84px;color:var(--green-3);opacity:.55}
+.float-card{position:absolute;background:var(--paper);border-radius:14px;box-shadow:var(--shadow);padding:12px 16px;display:flex;align-items:center;gap:12px;font-size:13px;color:var(--muted);border:1px solid var(--line)}
+.float-card b{display:block;font-family:var(--serif);font-size:20px;color:var(--green)}
+.float-card .ic{width:38px;height:38px;border-radius:10px;background:var(--gold-soft);display:grid;place-items:center;color:var(--green)}
+.float-card .ic svg{width:20px;height:20px}
+.fc1{left:-46px;bottom:70px;animation:bob 5s ease-in-out infinite}
+.fc2{right:-34px;top:54px;animation:bob 6s ease-in-out infinite .8s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.scroll-cue{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);z-index:2;width:26px;height:42px;border:2px solid var(--green);border-radius:20px;opacity:.6}
+.scroll-cue::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--gold);animation:cue 1.8s ease-in-out infinite}
+@keyframes cue{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+
+/* marquee banner */
+.marquee{background:var(--green);color:var(--ivory);overflow:hidden;position:relative;border-top:3px solid var(--gold);border-bottom:3px solid var(--gold)}
+.marquee-track{display:flex;gap:46px;padding:20px 0;width:max-content;animation:marq 38s linear infinite}
+.marquee span{font-family:var(--serif);font-size:22px;font-style:italic;white-space:nowrap;display:flex;align-items:center;gap:46px}
+.marquee span::after{content:"\2726";color:var(--gold);font-style:normal;font-size:16px}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* numbers */
+.numbers{background:var(--paper)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.stat{position:relative;padding:30px 28px;border-radius:var(--radius);background:var(--ivory);border:1px solid var(--line);overflow:hidden;transition:transform .35s,box-shadow .35s}
+.stat:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.stat::before{content:"";position:absolute;right:-40px;top:-40px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,rgba(194,122,67,.25),transparent 70%);transition:transform .5s}
+.stat:hover::before{transform:scale(1.6)}
+.stat .num{font-family:var(--serif);font-size:54px;font-weight:700;color:var(--green);line-height:1}
+.stat .num sup{font-size:28px;color:var(--gold);margin-left:2px;vertical-align:top;position:relative;top:6px}
+.stat .lbl{font-weight:600;margin-top:12px;color:var(--ink)}
+.stat .sub{font-size:13.5px;color:var(--muted);margin-top:4px}
+.stat .bar{height:3px;border-radius:3px;background:var(--line);margin-top:20px;overflow:hidden}
+.stat .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--green-3));transition:width 1.6s cubic-bezier(.2,.8,.2,1)}
+.stat.in .bar i{width:100%}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:start}
+.about-text p{font-size:17.5px;color:#333D45;margin-bottom:18px}
+.about-text p:first-of-type::first-letter{font-family:var(--serif);float:left;font-size:64px;line-height:.9;color:var(--gold);padding:6px 10px 0 0}
+.quote{margin-top:28px;padding:22px 26px;border-left:3px solid var(--gold);background:linear-gradient(90deg,rgba(194,122,67,.10),transparent);font-family:var(--serif);font-size:21px;font-style:italic;color:var(--green)}
+.side-cards{display:grid;gap:18px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:0 10px 30px -26px rgba(13,22,29,.5)}
+.card h3{font-size:20px;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.card h3 svg{width:22px;height:22px;color:var(--gold)}
+.lang{display:grid;grid-template-columns:1fr auto;gap:8px 14px;font-size:14.5px}
+.lang span:nth-child(even){color:var(--muted);font-size:13px;text-align:right}
+.edu-item+.edu-item{margin-top:14px;padding-top:14px;border-top:1px dashed var(--line)}
+.edu-item b{display:block;color:var(--green);font-size:15.5px}
+.edu-item small{color:var(--muted);font-size:13.5px}
+.facts{display:flex;flex-wrap:wrap;gap:8px}
+.facts span{font-size:13px;background:var(--ivory-2);color:var(--green);padding:6px 12px;border-radius:999px;font-weight:500}
+
+/* banner band */
+.band{position:relative;background:var(--green);color:var(--ivory);overflow:hidden;padding:88px 0}
+.band svg.lines{position:absolute;inset:0;width:100%;height:100%;opacity:.35}
+.band .lines path{stroke:var(--gold);stroke-width:1;fill:none;stroke-dasharray:4 12;animation:dash 26s linear infinite}
+.band-in{position:relative;text-align:center;max-width:820px;margin:0 auto}
+.band h2{color:var(--ivory);font-size:clamp(28px,4vw,44px);font-style:italic;font-weight:500}
+.band h2 em{color:var(--gold-2)}
+.band p{color:rgba(243,244,242,.75);margin-top:16px;font-size:16px}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.svc{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:30px 28px 28px;overflow:hidden;transition:transform .4s,box-shadow .4s,border-color .4s}
+.svc::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--green-3));transform:scaleX(0);transform-origin:left;transition:transform .45s}
+.svc:hover{transform:translateY(-8px);box-shadow:var(--shadow);border-color:rgba(194,122,67,.5)}
+.svc:hover::after{transform:scaleX(1)}
+.svc .ic{width:54px;height:54px;border-radius:14px;background:var(--green);color:var(--gold-2);display:grid;place-items:center;margin-bottom:20px;transition:transform .45s}
+.svc:hover .ic{transform:rotate(-8deg) scale(1.06)}
+.svc .ic svg{width:26px;height:26px}
+.svc h3{font-size:21px;margin-bottom:10px}
+.svc p{color:var(--muted);font-size:15px}
+.tools{margin-top:56px;text-align:center}
+.tools h3{font-size:22px;margin-bottom:22px}
+.chip-row{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.chips{display:flex;gap:12px;width:max-content;animation:marq 40s linear infinite;padding:6px 0}
+.chip-row.rev .chips{animation-direction:reverse;animation-duration:46s}
+.chip-row+.chip-row{margin-top:12px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;background:var(--paper);border:1px solid var(--line);font-size:14.5px;font-weight:500;color:var(--green);white-space:nowrap}
+.chip::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.chip-row:hover .chips{animation-play-state:paused}
+
+/* timeline */
+.experience{background:linear-gradient(180deg,var(--ivory) 0%,var(--ivory-2) 100%)}
+.timeline{position:relative;max-width:980px;margin:0 auto}
+.timeline::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;margin-left:-1px;background:var(--line)}
+.tl-fill{position:absolute;left:50%;top:0;width:2px;margin-left:-1px;height:0;background:linear-gradient(180deg,var(--gold),var(--green-3));transition:height .1s linear}
+.tl-item{position:relative;width:50%;padding:0 46px 54px 0}
+.tl-item:nth-child(odd){margin-left:50%;padding:0 0 54px 46px}
+.tl-dot{position:absolute;top:26px;right:-9px;width:18px;height:18px;border-radius:50%;background:var(--ivory);border:3px solid var(--gold);z-index:2;transition:background .4s,transform .4s}
+.tl-item:nth-child(odd) .tl-dot{left:-9px;right:auto}
+.tl-item.in .tl-dot{background:var(--green);transform:scale(1.15)}
+.tl-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:26px 28px;box-shadow:0 14px 36px -28px rgba(13,22,29,.55);transition:transform .35s,box-shadow .35s}
+.tl-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.tl-date{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--green);background:var(--gold-soft);padding:5px 12px;border-radius:999px;margin-bottom:12px}
+.tl-card h3{font-size:22px}
+.tl-co{color:var(--gold);font-weight:600;font-size:14.5px;margin:4px 0 14px}
+.tl-card ul{list-style:none;display:grid;gap:8px}
+.tl-card li{position:relative;padding-left:20px;font-size:14.8px;color:#3A444C}
+.tl-card li::before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;border-radius:2px;background:var(--gold);transform:rotate(45deg)}
+.tag-current{display:inline-flex;align-items:center;gap:6px;margin-left:8px;font-size:11.5px;color:var(--green-3);font-weight:600;vertical-align:middle}
+.tag-current::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green-3);animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(47,126,161,.6)}100%{box-shadow:0 0 0 10px rgba(47,126,161,0)}}
+
+/* work */
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.work{background:var(--paper);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:transform .4s,box-shadow .4s}
+.work:hover{transform:translateY(-8px);box-shadow:var(--shadow)}
+.work .banner{position:relative;height:190px;background:var(--green);overflow:hidden}
+.work .banner svg{position:absolute;inset:0;width:100%;height:100%;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.work:hover .banner svg{transform:scale(1.08)}
+.work .kind{position:absolute;left:18px;top:16px;font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;background:rgba(243,244,242,.92);color:var(--green);padding:5px 11px;border-radius:999px}
+.work .body{padding:24px 26px 26px;display:flex;flex-direction:column;gap:12px;flex:1}
+.work h3{font-size:21px}
+.work .meta{font-size:13px;color:var(--gold);font-weight:600}
+.work p{font-size:15px;color:var(--muted)}
+.work dl{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;font-size:13.8px;margin-top:auto;padding-top:14px;border-top:1px dashed var(--line)}
+.work dt{color:var(--muted)}
+.work dd{color:var(--green);font-weight:500}
+.note{margin-top:26px;font-size:13.5px;color:var(--muted);text-align:center}
+
+/* contact */
+.contact{position:relative;background:var(--green-ink);color:var(--ivory);overflow:hidden;padding:110px 0 40px}
+.contact svg.bgwave{position:absolute;inset:0;width:100%;height:100%;opacity:.5}
+.contact .bgwave path{fill:none;stroke:rgba(194,122,67,.4);stroke-width:1.2}
+.contact-in{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.contact h2{color:var(--ivory);font-size:clamp(34px,4.6vw,54px)}
+.contact h2 em{color:var(--gold-2);font-weight:500}
+.contact p.lead{color:rgba(243,244,242,.72);font-size:17px;margin:18px 0 30px;max-width:520px}
+.c-list{display:grid;gap:14px}
+.c-item{display:flex;align-items:center;gap:16px;padding:16px 20px;border-radius:16px;background:rgba(243,244,242,.06);border:1px solid rgba(150,205,232,.22);transition:background .3s,transform .3s,border-color .3s}
+.c-item:hover{background:rgba(243,244,242,.11);transform:translateX(6px);border-color:var(--gold)}
+.c-item .ic{width:44px;height:44px;border-radius:12px;background:var(--gold);color:var(--green-ink);display:grid;place-items:center;flex:none}
+.c-item .ic svg{width:20px;height:20px}
+.c-item small{display:block;color:rgba(243,244,242,.6);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase}
+.c-item b{font-weight:500;font-size:16px;word-break:break-word}
+.foot{position:relative;margin-top:80px;padding-top:26px;border-top:1px solid rgba(150,205,232,.2);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13.5px;color:rgba(243,244,242,.55)}
+.to-top{position:fixed;right:22px;bottom:22px;width:48px;height:48px;border-radius:50%;background:var(--gold);color:var(--green-ink);display:grid;place-items:center;box-shadow:0 14px 30px -12px rgba(0,0,0,.45);opacity:0;transform:translateY(20px);transition:opacity .3s,transform .3s;z-index:90}
+.to-top.show{opacity:1;transform:none}
+.to-top svg{width:20px;height:20px}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.reveal.left{transform:translateX(-40px)}
+.reveal.right{transform:translateX(40px)}
+.reveal.zoom{transform:scale(.94)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}
+.hero .stagger>*{opacity:0;transform:translateY(24px);animation:up .9s cubic-bezier(.2,.8,.2,1) forwards}
+.hero .stagger>*:nth-child(1){animation-delay:.1s}.hero .stagger>*:nth-child(2){animation-delay:.22s}.hero .stagger>*:nth-child(3){animation-delay:.34s}.hero .stagger>*:nth-child(4){animation-delay:.46s}.hero .stagger>*:nth-child(5){animation-delay:.58s}.hero .stagger>*:nth-child(6){animation-delay:.7s}
+@keyframes up{to{opacity:1;transform:none}}
+
+/* responsive */
+@media (max-width:1000px){
+  .hero-in{grid-template-columns:1fr;gap:70px;text-align:left}
+  .hero-bg .panel,.hero-bg svg.grid{width:100%;top:auto;height:46%;clip-path:polygon(0 14%,100% 0,100% 100%,0 100%)}
+  .photo-wrap{width:min(320px,74vw)}
+  .stats,.svc-grid,.work-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid,.contact-in{grid-template-columns:1fr}
+  .scroll-cue{display:none}
+}
+@media (max-width:860px){
+  .burger{display:block}
+  .menu{position:fixed;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;padding:14px 4vw 22px;background:var(--ivory);border-bottom:1px solid var(--line);box-shadow:0 20px 40px -24px rgba(0,0,0,.35);transform:translateY(-12px);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s}
+  .menu.open{opacity:1;transform:none;pointer-events:auto}
+  .menu a{padding:13px 10px;font-size:16px}
+  .menu .cta{margin:10px 0 0;text-align:center}
+  .timeline::before,.tl-fill{left:12px}
+  .tl-item,.tl-item:nth-child(odd){width:100%;margin-left:0;padding:0 0 38px 46px}
+  .tl-dot,.tl-item:nth-child(odd) .tl-dot{left:3px;right:auto}
+}
+@media (max-width:620px){
+  .section{padding:80px 0}
+  .svc-grid,.work-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr);gap:14px}
+  .stat{padding:22px 18px}
+  .stat .sub{display:none}
+  .fc1{left:-12px;bottom:-22px}.fc2{right:-10px;top:20px}
+  .hero{padding:40px 0 90px}
+  .stat .num{font-size:40px}
+  .stat .lbl{font-size:14px}
+  .marquee span{font-size:18px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal,.hero .stagger>*{opacity:1!important;transform:none!important}
+  .stat .bar i{width:100%}
+}
+
+/* language switch */
+.nav-right{display:flex;align-items:center;gap:10px}
+.lang-btn{display:inline-flex;align-items:center;padding:3px;border:1px solid var(--line);border-radius:999px;background:var(--paper);cursor:pointer;font:600 13px var(--sans)}
+.lang-btn span{padding:6px 11px;border-radius:999px;color:var(--muted);transition:background .3s,color .3s}
+.lang-btn span.on{background:var(--green);color:var(--gold-2)}
+.lang-btn span.ar-l{font-family:"Tajawal",var(--sans);font-size:14px}
+/* arabic + rtl */
+body.ar{font-family:"Tajawal",var(--sans)}
+body.ar h1,body.ar h2,body.ar h3,body.ar .role,body.ar .quote,body.ar .marquee span,body.ar .brand,body.ar .float-card b{font-family:"Amiri",var(--serif)}
+body.ar *{letter-spacing:0!important;font-style:normal!important;text-transform:none!important}
+body.ar h1{line-height:1.3}body.ar h2,body.ar h3{line-height:1.4}
+body.ar .hero p.lead,body.ar .about-text p{line-height:1.9}
+[dir=rtl] .hero-bg .panel,[dir=rtl] .hero-bg svg.grid{right:auto;left:0}
+[dir=rtl] .hero-bg .panel{clip-path:polygon(0 0,84% 0,100% 100%,0 100%)}
+[dir=rtl] .hero-bg svg.grid{transform:scaleX(-1)}
+[dir=rtl] .btn svg{transform:scaleX(-1)}
+[dir=rtl] .btn:hover svg{transform:scaleX(-1) translateX(4px)}
+[dir=rtl] .tl-card li{padding-left:0;padding-right:20px}
+[dir=rtl] .tl-card li::before{left:auto;right:0}
+[dir=rtl] .tag-current{margin-left:0;margin-right:8px}
+[dir=rtl] .quote{border-left:0;border-right:3px solid var(--gold);background:linear-gradient(270deg,rgba(194,122,67,.10),transparent)}
+[dir=rtl] .about-text p:first-of-type::first-letter{float:none;font-size:inherit;padding:0;color:inherit;font-family:inherit;line-height:inherit}
+[dir=rtl] .lang span:nth-child(even){text-align:left}
+[dir=rtl] .c-item:hover{transform:translateX(-6px)}
+[dir=rtl] .work .kind{left:auto;right:18px}
+[dir=rtl] .menu .cta{margin-left:0;margin-right:8px}
+[dir=rtl] .menu a::after,[dir=rtl] .svc::after{transform-origin:right}
+[dir=rtl] .marquee,[dir=rtl] .chip-row{direction:ltr}
+[dir=rtl] .marquee span,[dir=rtl] .chip{direction:rtl}
+[dir=rtl] .typed{border-right:0;border-left:2px solid var(--gold);padding-right:0;padding-left:4px}
+@media (max-width:1000px){[dir=rtl] .hero-bg .panel{clip-path:polygon(0 0,100% 14%,100% 100%,0 100%)}}
+@media (max-width:860px){
+  [dir=rtl] .timeline::before,[dir=rtl] .tl-fill{left:auto;right:12px}
+  [dir=rtl] .tl-item,[dir=rtl] .tl-item:nth-child(odd){padding:0 46px 38px 0}
+  [dir=rtl] .tl-dot,[dir=rtl] .tl-item:nth-child(odd) .tl-dot{left:auto;right:3px}
+  [dir=rtl] .menu .cta{margin:10px 0 0}
+}
+@media (max-width:420px){.brand span:last-child{font-size:16px}.lang-btn span{padding:6px 9px}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<nav class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a href="#home" class="brand"><span>Mohammed Shafeeh</span></a>
+    <div class="nav-right">
+    <ul class="menu" id="menu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#numbers">Numbers</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">What I do</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact" class="cta">Get in touch</a></li>
+    </ul>
+    <button class="lang-btn" id="langBtn" type="button" aria-label="Switch language / تغيير اللغة"><span class="en-l on">EN</span><span class="ar-l">عربي</span></button>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="orb o1"></div><div class="orb o2"></div>
+    <div class="panel"></div>
+    <svg class="grid" viewBox="0 0 500 700" preserveAspectRatio="xMidYMid slice">
+      <g>
+        <rect class="pane" x="120" y="60" width="80" height="110"/><rect class="pane" x="210" y="60" width="80" height="110"/><rect class="pane" x="300" y="60" width="80" height="110"/><rect class="pane" x="390" y="60" width="80" height="110"/>
+        <rect class="pane" x="120" y="180" width="80" height="110"/><rect class="shine" x="210" y="180" width="80" height="110"/><rect class="pane" x="300" y="180" width="80" height="110"/><rect class="pane" x="390" y="180" width="80" height="110"/>
+        <rect class="pane" x="120" y="300" width="80" height="110"/><rect class="pane" x="210" y="300" width="80" height="110"/><rect class="pane" x="300" y="300" width="80" height="110"/><rect class="shine" x="390" y="300" width="80" height="110" style="animation-delay:2s"/>
+        <rect class="pane" x="120" y="420" width="80" height="110"/><rect class="shine" x="210" y="420" width="80" height="110" style="animation-delay:4s"/><rect class="pane" x="300" y="420" width="80" height="110"/><rect class="pane" x="390" y="420" width="80" height="110"/>
+        <rect class="pane" x="120" y="540" width="80" height="110"/><rect class="pane" x="210" y="540" width="80" height="110"/><rect class="pane" x="300" y="540" width="80" height="110"/><rect class="pane" x="390" y="540" width="80" height="110"/>
+      </g>
+      <path class="ln" d="M0 640 L500 40"/><path class="ln" d="M60 700 L500 180" style="animation-duration:24s"/><path class="ln" d="M0 420 L360 0" style="animation-duration:30s"/>
+    </svg>
+  </div>
+
+  <div class="wrap hero-in">
+    <div class="stagger">
+      <span class="eyebrow">Jeddah, Saudi Arabia</span>
+      <h1>Mohammed <span class="gold">Shafeeh</span></h1>
+      <div class="role"><span class="typed" id="typed">Business Development Manager</span></div>
+      <p class="lead">Business development and sales professional with over 5 years of combined experience across business development, client relationship management, technical sales and IT infrastructure, in the Saudi Arabian and UAE markets.</p>
+      <div class="badges">
+        <span class="badge"><i></i>Aluminium &amp; façade systems</span>
+        <span class="badge"><i></i>Transferable Iqama</span>
+        <span class="badge"><i></i>Valid Saudi driving licence</span>
+      </div>
+      <div class="actions">
+        <a href="#contact" class="btn btn-gold">Get in touch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="#experience" class="btn btn-ghost">View experience</a>
+      </div>
+    </div>
+
+    <div class="photo-wrap">
+      <div class="photo-ring"></div>
+      <div class="photo">
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQFBQQFBwsHBwYGBw4KCggLEA4RERAOEA8SFBoWEhMYEw8QFh8XGBsbHR0dERYgIh8cIhocHRz/2wBDAQUFBQcGBw0HBw0cEhASHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBz/wAARCAH8AYYDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD7+ooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKz9S1az0qBpru4SKNVY/MfmP0XvQBoVE00a/edR/wKviz9pX9rpPBWsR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" alt="Mohammed Shafeeh" style="width:100%;height:100%;object-fit:cover;object-position:center 18%">
+            </div>
+      <div class="float-card fc1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg></span><span><b>5+ years</b>Combined experience</span></div>
+      <div class="float-card fc2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><span><b>KSA &amp; UAE</b>Markets served</span></div>
+    </div>
+  </div>
+  <a href="#numbers" class="scroll-cue" aria-label="Scroll down"></a>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Business development</span><span>Aluminium doors &amp; windows</span><span>Façade systems</span><span>Interior solutions</span><span>Steel</span><span>Construction solutions</span><span>IT solutions</span><span>Client relationships</span>
+    <span>Business development</span><span>Aluminium doors &amp; windows</span><span>Façade systems</span><span>Interior solutions</span><span>Steel</span><span>Construction solutions</span><span>IT solutions</span><span>Client relationships</span>
+  </div>
+</div>
+
+<section class="section numbers" id="numbers">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Key numbers</span>
+      <h2>At a glance</h2>
+      <p>Experience across two markets and six languages.</p>
+    </div>
+    <div class="stats">
+      <div class="stat reveal d1"><div class="num"><span class="count" data-to="5">0</span><sup>+</sup></div><div class="lbl">Years of experience</div><div class="sub">Business development, sales and IT</div><div class="bar"><i></i></div></div>
+      <div class="stat reveal d2"><div class="num"><span class="count" data-to="2">0</span></div><div class="lbl">Markets</div><div class="sub">Saudi Arabia and the UAE</div><div class="bar"><i></i></div></div>
+      <div class="stat reveal d3"><div class="num"><span class="count" data-to="6">0</span></div><div class="lbl">Languages</div><div class="sub">English, Arabic, Malayalam, Hindi, Urdu, Tamil</div><div class="bar"><i></i></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap about-grid">
+    <div class="about-text">
+      <div class="section-head reveal" style="margin-bottom:30px">
+        <span class="eyebrow">About</span>
+        <h2>Solution-focused sales, built on technical depth</h2>
+      </div>
+      <p class="reveal">I am a results-driven business development and sales professional with over five years of combined experience across business development, client relationship management, technical sales and IT infrastructure.</p>
+      <p class="reveal">I identify business opportunities, negotiate commercial terms, prepare proposals and quotations, and coordinate with technical teams to deliver customer requirements. My industry exposure covers aluminium and façade systems, steel, construction solutions and IT technology, in both the Saudi Arabian and UAE markets.</p>
+      <p class="reveal">A strong technical background in servers, networking, virtualisation and CRM/ERP systems lets me hold clear, solution-focused conversations with clients and build long-term professional relationships.</p>
+      <div class="quote reveal">Clear, solution-focused conversations. Long-term professional relationships.</div>
+    </div>
+    <div class="side-cards">
+      <div class="card reveal right d1">
+        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>Education</h3>
+        <div class="edu-item"><b>BCA, Bachelor of Computer Applications (2021)</b><small>Al Jamia Arts and Science College, Calicut University, Kerala, India</small></div>
+        <div class="edu-item"><b>Higher Secondary (2018)</b><small>Jeddah Ahdab International School, Jeddah</small></div>
+      </div>
+      <div class="card reveal right d2">
+        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16M9 3v2M7 5c0 5 4 9 9 10M14 5c0 4-3 8-9 10"/><path d="m13 21 4-9 4 9M14.5 18h5"/></svg>Languages</h3>
+        <div class="lang"><span>English</span><span>Fluent (professional)</span><span>Arabic</span><span>Conversational</span><span>Malayalam</span><span>Native</span><span>Hindi · Urdu · Tamil</span><span>Spoken</span></div>
+      </div>
+      <div class="card reveal right d3">
+        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.6 6.2L21 9l-5 4.4L17.5 20 12 16.6 6.5 20 8 13.4 3 9l6.4-.8Z"/></svg>Strengths</h3>
+        <div class="facts"><span>Communication</span><span>Problem solving</span><span>Confidentiality</span><span>Multitasking</span><span>Adaptability to new technology</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-label="Industries">
+  <svg class="lines" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 260 C300 120 600 320 1200 60"/><path d="M0 200 C320 40 700 280 1200 20" style="animation-duration:34s"/><path d="M0 300 C360 200 720 360 1200 140" style="animation-duration:40s"/>
+  </svg>
+  <div class="wrap band-in reveal zoom">
+    <h2>From <em>IT Sales Consultant</em> to <em>steel</em> and <em>aluminium &amp; façade systems</em></h2>
+    <p>Working with contractors, consultants, architects, developers and project owners across Saudi Arabia.</p>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">What I do</span>
+      <h2>Skills that move projects from lead to order</h2>
+    </div>
+    <div class="svc-grid">
+      <div class="svc reveal d1"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div><h3>Business development</h3><p>Lead generation, market research, new account development and partnership building across residential, commercial and construction sectors.</p></div>
+      <div class="svc reveal d2"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></div><h3>Sales &amp; negotiation</h3><p>Quotations, proposals, tenders, commercial negotiation, sales follow-up and reporting to management.</p></div>
+      <div class="svc reveal d3"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6.5 6.5-6.5s6.5 2.9 6.5 6.5"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16 14c3 0 5.5 2.4 5.5 5.5"/></svg></div><h3>Client relationships</h3><p>Building and maintaining relationships with contractors, consultants, architects, developers and project owners.</p></div>
+      <div class="svc reveal d1"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V5h6v16M13 21V9h6v12M7.5 9h1M7.5 13h1M15.5 13h1M15.5 17h1"/></svg></div><h3>Industry knowledge</h3><p>Aluminium doors, windows and façade systems, interior solutions, steel, and IT hardware and solutions.</p></div>
+      <div class="svc reveal d2"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/></svg></div><h3>Project coordination</h3><p>Working with technical teams to understand project requirements, prepare quotations and follow up on proposals.</p></div>
+      <div class="svc reveal d3"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg></div><h3>IT &amp; infrastructure</h3><p>Servers, workstations, networking, virtualisation, mail security, disaster recovery and IT asset management.</p></div>
+    </div>
+
+    <div class="tools reveal">
+      <h3>Tools &amp; technologies</h3>
+      <div class="chip-row"><div class="chips">
+        <span class="chip">CRM systems</span><span class="chip">ERP systems</span><span class="chip">Sangfor HCI</span><span class="chip">VMware</span><span class="chip">Mail security</span><span class="chip">Disaster recovery</span><span class="chip">Servers &amp; workstations</span><span class="chip">Networking</span><span class="chip">IT asset management</span>
+        <span class="chip">CRM systems</span><span class="chip">ERP systems</span><span class="chip">Sangfor HCI</span><span class="chip">VMware</span><span class="chip">Mail security</span><span class="chip">Disaster recovery</span><span class="chip">Servers &amp; workstations</span><span class="chip">Networking</span><span class="chip">IT asset management</span>
+      </div></div>
+      <div class="chip-row rev"><div class="chips">
+        <span class="chip">Quotations</span><span class="chip">Proposals</span><span class="chip">Tenders</span><span class="chip">Lead generation</span><span class="chip">Market research</span><span class="chip">Sales reporting</span><span class="chip">Customer databases</span><span class="chip">Aluminium doors &amp; windows</span><span class="chip">Façade systems</span>
+        <span class="chip">Quotations</span><span class="chip">Proposals</span><span class="chip">Tenders</span><span class="chip">Lead generation</span><span class="chip">Market research</span><span class="chip">Sales reporting</span><span class="chip">Customer databases</span><span class="chip">Aluminium doors &amp; windows</span><span class="chip">Façade systems</span>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section experience" id="experience">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Experience</span>
+      <h2>Career timeline</h2>
+      <p>From IT administration in India and the UAE to business development in Saudi Arabia's construction market.</p>
+    </div>
+    <div class="timeline" id="timeline">
+      <div class="tl-fill" id="tlFill"></div>
+
+      <div class="tl-item reveal">
+        <span class="tl-dot"></span>
+        <div class="tl-card">
+          <span class="tl-date">May 2026 – Present</span>
+          <h3>Business Development Manager <span class="tag-current">Current</span></h3>
+          <div class="tl-co">Prestige Creations Company · Jeddah, Saudi Arabia</div>
+          <ul>
+            <li>Identify and develop new business across residential, commercial and construction sectors.</li>
+            <li>Build relationships with contractors, consultants, architects, developers and project owners.</li>
+            <li>Present aluminium doors, windows, façade systems and interior solutions, and negotiate commercial terms.</li>
+            <li>Coordinate with technical teams on requirements and quotations; maintain customer databases and report to management.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tl-item reveal">
+        <span class="tl-dot"></span>
+        <div class="tl-card">
+          <span class="tl-date">Oct 2025 – Apr 2026</span>
+          <h3>Sales Specialist, Steel Industry</h3>
+          <div class="tl-co">Bader Salem Bugshan Trading Est · Jeddah, Saudi Arabia</div>
+          <ul>
+            <li>Managed sales activities and developed new business within the steel industry.</li>
+            <li>Built relationships with contractors, construction companies and business clients.</li>
+            <li>Handled inquiries, product requirements, quotations and sales negotiations.</li>
+            <li>Coordinated with internal departments on availability, pricing and orders.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tl-item reveal">
+        <span class="tl-dot"></span>
+        <div class="tl-card">
+          <span class="tl-date">Dec 2023 – Aug 2025</span>
+          <h3>IT Consultant &amp; Sales</h3>
+          <div class="tl-co">NEST Info Technology LLC · Dubai, UAE</div>
+          <ul>
+            <li>Developed customer relationships and opportunities for IT products and technology solutions.</li>
+            <li>Advised clients through planning, deployment and maintenance, including cyber security.</li>
+            <li>Prepared proposals and supported negotiations, IT project proposals and tenders.</li>
+            <li>Delivered technical training and workshops to staff and end-users.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tl-item reveal">
+        <span class="tl-dot"></span>
+        <div class="tl-card">
+          <span class="tl-date">Aug 2023 – Sep 2023</span>
+          <h3>IT Support Executive</h3>
+          <div class="tl-co">Agthia Corp – Al Ain Waters · Dubai, UAE</div>
+          <ul>
+            <li>Installed, configured and maintained servers, networks and computer systems.</li>
+            <li>Maintained IT inventory, system assets and user records.</li>
+            <li>Provided remote and on-site support to employees and branch offices.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tl-item reveal">
+        <span class="tl-dot"></span>
+        <div class="tl-card">
+          <span class="tl-date">May 2021 – Jul 2023</span>
+          <h3>System Administrator</h3>
+          <div class="tl-co">RAK Enterprises · Kerala, India</div>
+          <ul>
+            <li>Monitored system performance and troubleshot technical issues.</li>
+            <li>Managed user accounts, permissions and access controls.</li>
+            <li>Provided CRM support and assisted with IT budget planning and cost savings.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <svg class="bgwave" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 420 C240 340 420 520 700 430 S1050 300 1200 360"/><path d="M0 470 C260 390 460 560 740 470 S1060 350 1200 410"/><path d="M0 520 C280 440 500 600 780 510 S1080 400 1200 460"/>
+  </svg>
+  <div class="wrap contact-in">
+    <div class="reveal left">
+      <span class="eyebrow">Get in touch</span>
+      <h2 style="margin-top:14px">Looking for a <em>Business Development Manager</em>?</h2>
+      <p class="lead">Based in Jeddah with a transferable Iqama and a valid Saudi driving licence. Open to business development and sales opportunities.</p>
+      <a href="mailto:mohammedshafeeh@gmail.com" class="btn btn-gold">Send an email <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="c-list reveal right">
+      <a class="c-item" href="mailto:mohammedshafeeh@gmail.com"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>Email</small><b dir="ltr">mohammedshafeeh@gmail.com</b></span></a>
+      <a class="c-item" href="tel:+966558165710"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg></span><span><small>Phone / WhatsApp</small><b dir="ltr">+966 55 816 5710</b></span></a>
+      <a class="c-item" href="https://linkedin.com/in/mshafeeh" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6ZM2 9h4v12H2zM4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4Z"/></svg></span><span><small>LinkedIn</small><b dir="ltr">linkedin.com/in/mshafeeh</b></span></a>
+      <div class="c-item"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><small>Location</small><b>Jeddah, Saudi Arabia</b></span></div>
+    </div>
+  </div>
+  <div class="wrap foot">
+    <span>© <span id="yr"></span> Mohammed Shafeeh</span>
+    <span>Business Development Manager · Jeddah</span>
+  </div>
+</section>
+
+<a href="#home" class="to-top" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // mobile menu
+  var burger = document.getElementById('burger'), menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open);
+  });
+  menu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){
+    menu.classList.remove('open'); burger.classList.remove('open'); burger.setAttribute('aria-expanded', false);
+  });});
+
+  // typed role (per language)
+  var ROLES = {en:['Business Development Manager','Technical Sales','Aluminium & Façade Systems','Client Relationships'], ar:["مدير تطوير الأعمال", "المبيعات الفنية", "أنظمة الألمنيوم والواجهات", "علاقات العملاء"]};
+  var lang = 'en', roles = ROLES.en, el = document.getElementById('typed');
+  var r = 0, i = roles[0].length, del = true, timer = null;
+  function tick(){
+    var w = roles[r];
+    if (del) { i--; el.textContent = w.slice(0, i); if (i <= 0) { del = false; r = (r + 1) % roles.length; } }
+    else { var n = roles[r]; i++; el.textContent = n.slice(0, i); if (i >= n.length) { del = true; timer = setTimeout(tick, 2200); return; } }
+    timer = setTimeout(tick, del ? 38 : 70);
+  }
+  function restartTyping(){ clearTimeout(timer); roles = ROLES[lang]; r = 0; i = roles[0].length; del = true; el.textContent = roles[0]; if (!reduce) timer = setTimeout(tick, 2600); }
+  restartTyping();
+
+  // translation (text nodes)
+  var AR = {"Mohammed Shafeeh": "محمد شفيع", "Home": "الرئيسية", "Numbers": "الأرقام", "About": "نبذة", "What I do": "خدماتي", "Experience": "الخبرات", "Work": "الأعمال", "Get in touch": "تواصل معي", "Jeddah, Saudi Arabia": "جدة، المملكة العربية السعودية", "Mohammed": "محمد", "Shafeeh": "شفيع", "Business Development Manager": "مدير تطوير الأعمال", "Business development and sales professional with over 5 years of combined experience across business development, client relationship management, technical sales and IT infrastructure, in the Saudi Arabian and UAE markets.": "متخصص في تطوير الأعمال والمبيعات بخبرة تزيد على 5 سنوات في تطوير الأعمال وإدارة علاقات العملاء والمبيعات الفنية والبنية التحتية لتقنية المعلومات، في السوقين السعودي والإماراتي.", "Aluminium & façade systems": "أنظمة الألمنيوم والواجهات", "Transferable Iqama": "إقامة قابلة للنقل", "Valid Saudi driving licence": "رخصة قيادة سعودية سارية", "View experience": "عرض الخبرات", "5+ years": "+5 سنوات", "Combined experience": "خبرة متنوعة", "KSA & UAE": "السعودية والإمارات", "Markets served": "الأسواق التي عملت بها", "Business development": "تطوير الأعمال", "Aluminium doors & windows": "أبواب ونوافذ الألمنيوم", "Façade systems": "أنظمة الواجهات", "Interior solutions": "الحلول الداخلية", "Steel": "الحديد والصلب", "Construction solutions": "حلول البناء", "IT solutions": "حلول تقنية المعلومات", "Client relationships": "علاقات العملاء", "Key numbers": "أرقام رئيسية", "Activity at a glance": "نظرة سريعة على النشاط", "Experience across two markets, and the business development activity behind it.": "خبرة في سوقين، ونشاط تطوير الأعمال الذي يقف خلفها.", "Years of experience": "سنوات الخبرة", "Business development, sales and IT": "تطوير الأعمال والمبيعات وتقنية المعلومات", "Markets": "الأسواق", "Saudi Arabia and the UAE": "السعودية والإمارات", "Companies in prospect database": "شركة في قاعدة بيانات العملاء المحتملين", "Consultants, contractors, developers, architects": "استشاريون ومقاولون ومطورون ومعماريون", "Project quotations tracked": "عرض سعر لمشاريع تمت متابعته", "Aluminium doors, windows and façade work": "أبواب ونوافذ الألمنيوم وأعمال الواجهات", "Client appointments logged": "موعد مع عملاء تم تسجيله", "Consultants, contractors and project teams": "استشاريون ومقاولون وفرق مشاريع", "Languages": "اللغات", "English, Arabic, Malayalam, Hindi, Urdu, Tamil": "الإنجليزية، العربية، المالايالامية، الهندية، الأردية، التاميلية", "Solution-focused sales, built on technical depth": "مبيعات تركّز على الحلول، مبنية على عمق تقني", "I am a results-driven business development and sales professional with over five years of combined experience across business development, client relationship management, technical sales and IT infrastructure.": "أنا متخصص في تطوير الأعمال والمبيعات أركّز على النتائج، بخبرة تزيد على خمس سنوات في تطوير الأعمال وإدارة علاقات العملاء والمبيعات الفنية والبنية التحتية لتقنية المعلومات.", "I identify business opportunities, negotiate commercial terms, prepare proposals and quotations, and coordinate with technical teams to deliver customer requirements. My industry exposure covers aluminium and façade systems, steel, construction solutions and IT technology, in both the Saudi Arabian and UAE markets.": "أحدد فرص الأعمال، وأتفاوض على الشروط التجارية، وأُعدّ العروض الفنية وعروض الأسعار، وأنسّق مع الفرق الفنية لتلبية متطلبات العملاء. تشمل خبرتي أنظمة الألمنيوم والواجهات والحديد وحلول البناء وتقنية المعلومات، في السوقين السعودي والإماراتي.", "A strong technical background in servers, networking, virtualisation and CRM/ERP systems lets me hold clear, solution-focused conversations with clients and build long-term professional relationships.": "تتيح لي خلفيتي التقنية القوية في الخوادم والشبكات والمحاكاة الافتراضية وأنظمة CRM/ERP إجراء حوارات واضحة مع العملاء تركّز على الحلول، وبناء علاقات مهنية طويلة الأمد.", "Clear, solution-focused conversations. Long-term professional relationships.": "حوارات واضحة تركّز على الحلول. علاقات مهنية طويلة الأمد.", "Education": "التعليم", "BCA, Bachelor of Computer Applications (2021)": "بكالوريوس تطبيقات الحاسب BCA (2021)", "Al Jamia Arts and Science College, Calicut University, Kerala, India": "كلية الجامعة للآداب والعلوم، جامعة كاليكوت، كيرالا، الهند", "Higher Secondary (2018)": "الثانوية العامة (2018)", "Jeddah Ahdab International School, Jeddah": "مدرسة جدة أهداب العالمية، جدة", "English": "الإنجليزية", "Fluent (professional)": "بطلاقة (مهنية)", "Arabic": "العربية", "Conversational": "محادثة", "Malayalam": "المالايالامية", "Native": "اللغة الأم", "Hindi · Urdu · Tamil": "الهندية · الأردية · التاميلية", "Spoken": "تحدّثًا", "Strengths": "نقاط القوة", "Communication": "التواصل", "Problem solving": "حل المشكلات", "Confidentiality": "السرية", "Multitasking": "تعدد المهام", "Adaptability to new technology": "التكيّف مع التقنيات الجديدة", "From": "من", "aluminium & façade systems": "أنظمة الألمنيوم والواجهات", "to": "إلى", "steel": "الحديد", "and": "و", "Working with contractors, consultants, architects, developers and project owners across Saudi Arabia.": "العمل مع المقاولين والاستشاريين والمعماريين والمطورين وملاك المشاريع في أنحاء المملكة العربية السعودية.", "Skills that move projects from lead to order": "مهارات تنقل المشاريع من فرصة إلى طلب", "Lead generation, market research, new account development and partnership building across residential, commercial and construction sectors.": "البحث عن مشاريع وعملاء جدد في الأعمال السكنية والتجارية والإنشائية.", "Sales & negotiation": "المبيعات والتفاوض", "Quotations, proposals, tenders, commercial negotiation, sales follow-up and reporting to management.": "إعداد عروض الأسعار والعروض الفنية، والتفاوض على الأسعار والشروط، والمتابعة حتى يتخذ العميل قراره.", "Building and maintaining relationships with contractors, consultants, architects, developers and project owners.": "التواصل المستمر مع المقاولين والاستشاريين والمعماريين والمطورين وملاك المشاريع.", "Industry knowledge": "المعرفة بالقطاع", "Aluminium doors, windows and façade systems, interior solutions, steel, and IT hardware and solutions.": "أبواب ونوافذ وأنظمة واجهات الألمنيوم، والحلول الداخلية، والحديد، وأجهزة وحلول تقنية المعلومات.", "Project coordination": "تنسيق المشاريع", "Working with technical teams to understand project requirements, prepare quotations and follow up on proposals.": "العمل مع الفريق الفني على المتطلبات وعروض الأسعار، ليحصل العميل على ما طلبه.", "IT & infrastructure": "تقنية المعلومات والبنية التحتية", "Servers, workstations, networking, virtualisation, mail security, disaster recovery and IT asset management.": "الخوادم والشبكات والمحاكاة الافتراضية وأمن البريد والنسخ الاحتياطي، من سنوات عملي في تقنية المعلومات.", "Tools & technologies": "الأدوات والتقنيات", "CRM systems": "أنظمة CRM", "ERP systems": "أنظمة ERP", "Mail security": "أمن البريد الإلكتروني", "Disaster recovery": "التعافي من الكوارث", "Servers & workstations": "الخوادم ومحطات العمل", "Networking": "الشبكات", "IT asset management": "إدارة أصول تقنية المعلومات", "Quotations": "عروض الأسعار", "Proposals": "العروض الفنية", "Tenders": "المناقصات", "Lead generation": "توليد الفرص", "Market research": "أبحاث السوق", "Sales reporting": "تقارير المبيعات", "Customer databases": "قواعد بيانات العملاء", "Career timeline": "المسيرة المهنية", "From IT administration in India and the UAE to business development in Saudi Arabia's construction market.": "من إدارة أنظمة تقنية المعلومات في الهند والإمارات إلى تطوير الأعمال في قطاع البناء بالمملكة العربية السعودية.", "May 2026 – Present": "مايو 2026 – حتى الآن", "Current": "حالي", "Prestige Creations Company · Jeddah, Saudi Arabia": "Prestige Creations Company · جدة، المملكة العربية السعودية", "Identify and develop new business across residential, commercial and construction sectors.": "تحديد فرص أعمال جديدة وتطويرها في القطاعات السكنية والتجارية والإنشائية.", "Build relationships with contractors, consultants, architects, developers and project owners.": "بناء علاقات مع المقاولين والاستشاريين والمعماريين والمطورين وملاك المشاريع.", "Present aluminium doors, windows, façade systems and interior solutions, and negotiate commercial terms.": "تقديم أبواب ونوافذ الألمنيوم وأنظمة الواجهات والحلول الداخلية، والتفاوض على الشروط التجارية.", "Coordinate with technical teams on requirements and quotations; maintain customer databases and report to management.": "التنسيق مع الفرق الفنية بشأن المتطلبات وعروض الأسعار، وتحديث قواعد بيانات العملاء ورفع التقارير للإدارة.", "Oct 2025 – Apr 2026": "أكتوبر 2025 – أبريل 2026", "Sales Specialist, Steel Industry": "أخصائي مبيعات، قطاع الحديد", "Bader Salem Bugshan Trading Est · Jeddah, Saudi Arabia": "مؤسسة بدر سالم بقشان التجارية · جدة، المملكة العربية السعودية", "Managed sales activities and developed new business within the steel industry.": "إدارة أنشطة المبيعات وتطوير أعمال جديدة في قطاع الحديد.", "Built relationships with contractors, construction companies and business clients.": "بناء علاقات مع المقاولين وشركات البناء وعملاء الأعمال.", "Handled inquiries, product requirements, quotations and sales negotiations.": "التعامل مع الاستفسارات ومتطلبات المنتجات وعروض الأسعار ومفاوضات البيع.", "Coordinated with internal departments on availability, pricing and orders.": "التنسيق مع الأقسام الداخلية بشأن التوفر والتسعير والطلبات.", "Dec 2023 – Aug 2025": "ديسمبر 2023 – أغسطس 2025", "IT Consultant & Sales": "مستشار ومبيعات تقنية المعلومات", "NEST Info Technology LLC · Dubai, UAE": "NEST Info Technology LLC · دبي، الإمارات", "Developed customer relationships and opportunities for IT products and technology solutions.": "تطوير علاقات العملاء والفرص لمنتجات وحلول تقنية المعلومات.", "Advised clients through planning, deployment and maintenance, including cyber security.": "تقديم الاستشارات للعملاء في التخطيط والتنفيذ والصيانة، بما في ذلك الأمن السيبراني.", "Prepared proposals and supported negotiations, IT project proposals and tenders.": "إعداد العروض ودعم المفاوضات وعروض مشاريع تقنية المعلومات والمناقصات.", "Delivered technical training and workshops to staff and end-users.": "تقديم تدريب فني وورش عمل للموظفين والمستخدمين.", "Aug 2023 – Sep 2023": "أغسطس 2023 – سبتمبر 2023", "IT Support Executive": "تنفيذي دعم تقنية المعلومات", "Agthia Corp – Al Ain Waters · Dubai, UAE": "Agthia Corp – Al Ain Waters · دبي، الإمارات", "Installed, configured and maintained servers, networks and computer systems.": "تركيب وتهيئة وصيانة الخوادم والشبكات وأنظمة الحاسب.", "Maintained IT inventory, system assets and user records.": "تحديث سجلات مخزون تقنية المعلومات وأصول الأنظمة وبيانات المستخدمين.", "Provided remote and on-site support to employees and branch offices.": "تقديم الدعم عن بُعد وفي الموقع للموظفين والفروع.", "May 2021 – Jul 2023": "مايو 2021 – يوليو 2023", "System Administrator": "مسؤول أنظمة", "RAK Enterprises · Kerala, India": "RAK Enterprises · كيرالا، الهند", "Monitored system performance and troubleshot technical issues.": "مراقبة أداء الأنظمة وحل المشكلات الفنية.", "Managed user accounts, permissions and access controls.": "إدارة حسابات المستخدمين والصلاحيات وضوابط الوصول.", "Provided CRM support and assisted with IT budget planning and cost savings.": "تقديم دعم أنظمة CRM والمساعدة في تخطيط ميزانية تقنية المعلومات وخفض التكاليف.", "Selected work": "أعمال مختارة", "Projects I've worked on": "مشاريع عملت عليها", "Three examples, anonymised. Client names and values are kept confidential.": "ثلاثة أمثلة دون ذكر الأسماء. أسماء العملاء والقيم سرية.", "Aluminium systems": "أنظمة الألمنيوم", "Commercial · Jeddah · 2026": "تجاري · جدة · 2026", "Bi-fold windows & doors package": "حزمة نوافذ وأبواب قابلة للطي", "Prepared the quotation for bi-fold windows and doors for a commercial client, coordinating requirements with the technical team and following up through to award.": "إعداد عرض السعر لنوافذ وأبواب قابلة للطي لعميل تجاري، مع تنسيق المتطلبات مع الفريق الفني والمتابعة حتى الترسية.", "Scope": "النطاق", "Bi-fold windows + doors": "نوافذ + أبواب قابلة للطي", "Role": "الدور", "Business development, quotation, follow-up": "تطوير الأعمال، عرض السعر، المتابعة", "Outcome": "النتيجة", "Awarded": "تمت الترسية", "Hospitality group · UAE": "مجموعة ضيافة · الإمارات", "Mail security & cloud disaster recovery": "أمن البريد والتعافي من الكوارث سحابيًا", "Proposed and supported a mail security solution with disaster recovery on the cloud, built on Sangfor HCI, for a hospitality client.": "اقتراح ودعم حل لأمن البريد مع التعافي من الكوارث على السحابة، مبني على Sangfor HCI، لعميل في قطاع الضيافة.", "Technology": "التقنية", "Sangfor HCI, mail security, DR": "Sangfor HCI، أمن البريد، التعافي من الكوارث", "IT consultant & sales": "مستشار ومبيعات تقنية المعلومات", "[edit] add result": "[تعديل] أضف النتيجة", "Virtualisation": "المحاكاة الافتراضية", "Corporate client · UAE": "عميل مؤسسي · الإمارات", "Hyper-converged infrastructure proof of concept": "إثبات مفهوم للبنية التحتية فائقة التقارب", "Ran a Sangfor HCI proof of concept (POC) for a business group, completed successfully, alongside a VMware virtualisation solution for a separate client.": "تنفيذ إثبات مفهوم (POC) لـ Sangfor HCI لمجموعة أعمال واكتماله بنجاح، إلى جانب حل محاكاة افتراضية VMware لعميل آخر.", "Sangfor HCI, VMware": "Sangfor HCI، VMware", "POC completed": "اكتمل إثبات المفهوم", "More project details available on request.": "تفاصيل إضافية عن المشاريع متاحة عند الطلب.", "Let's talk about your": "لنتحدث عن", "next project": "مشروعك القادم", "Based in Jeddah with a transferable Iqama and a valid Saudi driving licence. Open to business development and sales opportunities.": "مقيم في جدة بإقامة قابلة للنقل ورخصة قيادة سعودية سارية. منفتح على فرص تطوير الأعمال والمبيعات.", "Send an email": "أرسل بريدًا إلكترونيًا", "Email": "البريد الإلكتروني", "Phone / WhatsApp": "الهاتف / واتساب", "LinkedIn": "لينكدإن", "Location": "الموقع", "Business Development Manager · Jeddah": "مدير تطوير الأعمال · جدة", "At a glance": "نظرة سريعة", "Looking for a": "هل تبحث عن", "?": "؟", "IT Sales Consultant": "مستشار مبيعات تقنية المعلومات", "I work in business development for aluminium doors, windows and façade systems in Jeddah. Before that I sold steel here and IT solutions in Dubai, so I am comfortable on both the technical and the commercial side.": "أعمل في تطوير الأعمال لأبواب ونوافذ الألمنيوم وأنظمة الواجهات في جدة. وقبل ذلك عملت في مبيعات الحديد هنا، ومبيعات حلول تقنية المعلومات في دبي، لذلك أتعامل بارتياح مع الجانبين الفني والتجاري.", "In sales and IT": "في المبيعات وتقنية المعلومات", "Where I have worked": "حيث عملت", "Quick facts": "معلومات سريعة", "Five years of sales and IT work in Saudi Arabia and the UAE.": "خمس سنوات من العمل في المبيعات وتقنية المعلومات في السعودية والإمارات.", "A bit about me": "نبذة عني", "I have spent the last five years in IT and sales, first in India, then in Dubai, and now in Jeddah.": "قضيت السنوات الخمس الماضية في تقنية المعلومات والمبيعات، بدأت في الهند، ثم دبي، والآن في جدة.", "At Prestige Creations I look after business development for aluminium doors, windows, façade systems and interior solutions. I work with contractors, consultants, architects and developers: finding upcoming projects, preparing quotations and following them up with our technical team.": "في Prestige Creations أتولى تطوير الأعمال لأبواب ونوافذ الألمنيوم وأنظمة الواجهات والحلول الداخلية. أعمل مع المقاولين والاستشاريين والمعماريين والمطورين: أبحث عن المشاريع القادمة، وأُعدّ عروض الأسعار، وأتابعها مع فريقنا الفني.", "Before this I sold steel at Bader Salem Bugshan Trading in Jeddah, and before that I worked in IT sales and support in Dubai. That IT background still helps. I can read a technical requirement and explain it to a client in simple terms.": "قبل ذلك عملت في مبيعات الحديد لدى مؤسسة بدر سالم بقشان التجارية في جدة، وقبلها في مبيعات ودعم تقنية المعلومات في دبي. وما زالت هذه الخلفية التقنية تفيدني، فأستطيع فهم المتطلبات الفنية وشرحها للعميل بكلمات بسيطة.", "Skills": "المهارات", "Products I know": "منتجات أعرفها", "Aluminium doors and windows, façade systems, interior solutions, steel, and IT hardware.": "أبواب ونوافذ الألمنيوم، وأنظمة الواجهات، والحلول الداخلية، والحديد، وأجهزة تقنية المعلومات.", "Tools I use": "أدوات أستخدمها", "India, then Dubai, now Jeddah.": "الهند، ثم دبي، والآن جدة.", "I am based in Jeddah with a transferable Iqama and a Saudi driving licence. If you are hiring for business development or sales, I would be glad to talk.": "أقيم في جدة ولدي إقامة قابلة للنقل ورخصة قيادة سعودية. إذا كنتم توظفون في تطوير الأعمال أو المبيعات، يسعدني التواصل معكم.", "Email me": "راسلني", "Experience across two markets and six languages.": "خبرة في سوقين وست لغات."};
+  var nodes = [];
+  (function collect(){
+    var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {acceptNode: function(n){
+      var p = n.parentElement;
+      if (!p || p.closest('script,style,svg,#typed')) return NodeFilter.FILTER_REJECT;
+      var k = n.nodeValue.trim().replace(/\s+/g,' ');
+      return AR[k] ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+    }});
+    var n; while ((n = w.nextNode())) { var v = n.nodeValue; var k = v.trim().replace(/\s+/g,' '); var lead = v.match(/^\s*/)[0], trail = v.match(/\s*$/)[0]; if (AR[k] === 'و') trail = ''; nodes.push({n:n, en:v, ar:lead + AR[k] + trail}); }
+  })();
+  var btn = document.getElementById('langBtn');
+  function setLang(l){
+    lang = l;
+    nodes.forEach(function(o){ o.n.nodeValue = l === 'ar' ? o.ar : o.en; });
+    document.documentElement.lang = l;
+    document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr';
+    document.body.classList.toggle('ar', l === 'ar');
+    document.title = l === 'ar' ? 'محمد شفيع | مدير تطوير الأعمال' : 'Mohammed Shafeeh | Business Development Manager';
+    btn.querySelector('.en-l').classList.toggle('on', l === 'en');
+    btn.querySelector('.ar-l').classList.toggle('on', l === 'ar');
+    restartTyping();
+    try { localStorage.setItem('ms-lang', l); } catch(e) {}
+  }
+  btn.addEventListener('click', function(){ setLang(lang === 'en' ? 'ar' : 'en'); });
+  var saved = null;
+  try { saved = localStorage.getItem('ms-lang'); } catch(e) {}
+  if (/[?&]lang=ar/.test(location.search)) saved = 'ar';
+  if (saved === 'ar') setLang('ar');
+
+  // reveal + counters
+  function count(node){
+    var to = +node.dataset.to, start = null, dur = 1600;
+    if (reduce) { node.textContent = to; return; }
+    function step(ts){ if(!start) start = ts; var p = Math.min((ts - start) / dur, 1); node.textContent = Math.round(to * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(step); }
+    requestAnimationFrame(step);
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        var c = e.target.querySelector && e.target.querySelector('.count');
+        if (c && !c.dataset.done) { c.dataset.done = 1; count(c); }
+        io.unobserve(e.target);
+      }
+    });
+  }, {threshold: 0.16, rootMargin: '0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(function(n){ io.observe(n); });
+
+  // scroll effects: nav, progress, timeline, active link, back to top
+  var nav = document.getElementById('nav'), prog = document.getElementById('progress'), top = document.getElementById('toTop');
+  var tl = document.getElementById('timeline'), fill = document.getElementById('tlFill');
+  var links = Array.prototype.slice.call(document.querySelectorAll('.menu a:not(.cta)'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function onScroll(){
+    var y = window.scrollY, h = document.documentElement.scrollHeight - innerHeight;
+    nav.classList.toggle('scrolled', y > 10);
+    prog.style.width = (h > 0 ? y / h * 100 : 0) + '%';
+    top.classList.toggle('show', y > 700);
+    var r = tl.getBoundingClientRect(), vis = Math.min(Math.max((innerHeight * 0.6 - r.top) / r.height, 0), 1);
+    fill.style.height = (vis * 100) + '%';
+    var cur = 0;
+    sections.forEach(function(s, k){ if (s && s.getBoundingClientRect().top < 140) cur = k; });
+    links.forEach(function(a, k){ a.classList.toggle('active', k === cur); });
+  }
+  addEventListener('scroll', onScroll, {passive: true}); onScroll();
+})();
+</script>
+</body>
+</html>
